@@ -1,10 +1,5 @@
 <div align="center">
 
-# Hi, I'm smallghost42
-
-**Computer Science student** · DevOps · Cloud · Security
-
-
 <div align="center">
 
 <a href="https://github.com/smallghost42/github-stats">
